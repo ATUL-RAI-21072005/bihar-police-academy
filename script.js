@@ -216,19 +216,19 @@ document.addEventListener('DOMContentLoaded', () => {
             ]
         },
         // Add new candidate records below
-        "2350914255": {
-            password: "09.09.2001",
+          "2914030510": {
+            password: "09-09-2001",
             profile: {
                 name: "Vashisht Muni",
-                roll: "2350914255",
+                roll: "2914030510",
                 post: "Havildar",
                 advt: "ADVT-01/2024",
                 totalMarks: "100",
-                obtainedMarks: "75",
+                obtainedMarks: "78",
                 status: "PASS"
             },
             marks: [
-                { subject: "Written Test", max: 100, obtained: 75 },
+                { subject: "Main Written Test", max: 100, obtained: 78 },
 
             ]
         }
