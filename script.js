@@ -203,7 +203,7 @@ document.addEventListener('DOMContentLoaded', () => {
             password: "10-03-2004",
             profile: {
                 name: "Soni Tiwari",
-                roll: ""2914030912",
+                roll: "2914030912",
                 post: "Havildar",
                 advt: "ADVT-01/2024",
                 totalMarks: "100",
