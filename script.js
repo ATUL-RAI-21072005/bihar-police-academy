@@ -199,20 +199,20 @@ document.addEventListener('DOMContentLoaded', () => {
             ]
         },
         // Add new candidate records below
-        "2350915872": {
-            password: "10.03.2004",
+        "2914030912": {
+            password: "10-03-2004",
             profile: {
                 name: "Soni Tiwari",
-                roll: "2350915872",
+                roll: ""2914030912",
                 post: "Havildar",
                 advt: "ADVT-01/2024",
                 totalMarks: "100",
-                obtainedMarks: "72",
+                obtainedMarks: "81",
                 status: "PASS"
             },
             marks: [
-                { subject: "Written Test", max: 100, obtained: 72 },
-                
+                { subject: "Main Written Test", max: 100, obtained: 81 },
+
             ]
         },
         // Add new candidate records below
